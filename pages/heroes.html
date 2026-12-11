@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>DC Universe - Heroes</title>
+     <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+     <header class="site-header">
+          <div class="header-inner">
+               <a href="../index.html" class="brand" aria-label="DC Archive Inicio">
+                    <img src="../img/DC_Comics_2024.svg.webp" alt="Logo de DC">
+               </a>
+
+               <nav class="main-nav" aria-label="Navegación principal">
+                    <ul>
+                         <li><a href="../index.html">Inicio</a></li>
+                         <li><a href="heroes.html" class="activo">Héroes</a></li>
+                         <li><a href="villanos.html">Villanos</a></li>
+                    </ul>
+               </nav>
+          </div>
+     </header>
+
+     <main>
+          <section class="page-head">
+               <p class="eyebrow eyebrow-hero">CATÁLOGO · ALIANZA</p>
+               <h1>Héroes del Universo DC</h1>
+               <p class="page-lead">
+                    Figuras clave de la Liga de la Justicia y aliados que defienden sus ciudades y el equilibrio del
+                    mundo.
+               </p>
+          </section>
+
+          <div class="catalog-toolbar">
+               <p class="fav-counter" id="fav-counter">Favoritos en esta sección: 0 (Total guardados: 0)</p>
+               <div class="toolbar-actions">
+                    <button type="button" class="filter-chip is-active" id="btn-all">Todos</button>
+                    <button type="button" class="filter-chip" id="btn-favs">Solo favoritos</button>
+                    <button type="button" class="filter-chip filter-clear" id="btn-clear">Limpiar favoritos</button>
+               </div>
+          </div>
+
+          <section class="cards-grid" aria-label="Listado de héroes">
+               <article class="char-card char-hero" data-id="hero-batman">
+                    <div class="char-media">
+                         <img src="../img/Batman.webp" alt="Batman">
+                    </div>
+                    <div class="char-body">
+                         <div class="char-top">
+                              <span class="char-badge">GOTHAM CITY</span>
+                              <button type="button" class="fav-btn" aria-pressed="false"
+                                   aria-label="Añadir Batman a favoritos">
+                                   ♡ Favorito
+                              </button>
+                         </div>
+                         <h2>Batman</h2>
+                         <p class="char-desc">
+                              Sin metahumanos ni poderes: su arma principal es la mente deductiva, las artes marciales y
+                              el equipo táctico.
+                         </p>
+                         <dl class="char-meta">
+                              <div>
+                                   <dt>Identidad</dt>
+                                   <dd>Bruce Wayne</dd>
+                              </div>
+                              <div>
+                                   <dt>Rol</dt>
+                                   <dd>Detective y estratega</dd>
+                              </div>
+                         </dl>
+                    </div>
+               </article>
+
+               <article class="char-card char-hero" data-id="hero-superman">
+                    <div class="char-media">
+                         <img src="../img/Superman.webp" alt="Superman">
+                    </div>
+                    <div class="char-body">
+                         <div class="char-top">
+                              <span class="char-badge">METRÓPOLIS</span>
+                              <button type="button" class="fav-btn" aria-pressed="false"
+                                   aria-label="Añadir Superman a favoritos">
+                                   ♡ Favorito
+                              </button>
+                         </div>
+                         <h2>Superman</h2>
+                         <p class="char-desc">
+                              Criado en Kansas bajo un sol amarillo, combina fuerza descomunal, vuelo y visión
+                              calorífica con un fuerte sentido moral.
+                         </p>
+                         <dl class="char-meta">
+                              <div>
+                                   <dt>Identidad</dt>
+                                   <dd>Clark Kent / Kal-El</dd>
+                              </div>
+                              <div>
+                                   <dt>Origen</dt>
+                                   <dd>Krypton</dd>
+                              </div>
+                         </dl>
+                    </div>
+               </article>
+
+               <article class="char-card char-hero" data-id="hero-wonder-woman">
+                    <div class="char-media">
+                         <img src="../img/wonderwoman.jpeg" alt="Wonder Woman">
+                    </div>
+                    <div class="char-body">
+                         <div class="char-top">
+                              <span class="char-badge">THEMYSCIRA</span>
+                              <button type="button" class="fav-btn" aria-pressed="false"
+                                   aria-label="Añadir Wonder Woman a favoritos">
+                                   ♡ Favorito
+                              </button>
+                         </div>
+                         <h2>Wonder Woman</h2>
+                         <p class="char-desc">
+                              Guerrera y embajadora amazónica entrenada en combate cuerpo a cuerpo, con el Lazo de la
+                              Verdad y brazaletes protectores.
+                         </p>
+                         <dl class="char-meta">
+                              <div>
+                                   <dt>Identidad</dt>
+                                   <dd>Diana Prince</dd>
+                              </div>
+                              <div>
+                                   <dt>Rol</dt>
+                                   <dd>Campeona amazónica</dd>
+                              </div>
+                         </dl>
+                    </div>
+               </article>
+
+               <article class="char-card char-hero" data-id="hero-flash">
+                    <div class="char-media">
+                         <img src="../img/The_Flash.webp" alt="The Flash">
+                    </div>
+                    <div class="char-body">
+                         <div class="char-top">
+                              <span class="char-badge">CENTRAL CITY</span>
+                              <button type="button" class="fav-btn" aria-pressed="false"
+                                   aria-label="Añadir The Flash a favoritos">
+                                   ♡ Favorito
+                              </button>
+                         </div>
+                         <h2>The Flash</h2>
+                         <p class="char-desc">
+                              Conectado a la Speed Force, es capaz de correr a velocidades extremas, vibrar a través de
+                              la materia y alterar el tiempo.
+                         </p>
+                         <dl class="char-meta">
+                              <div>
+                                   <dt>Identidad</dt>
+                                   <dd>Barry Allen</dd>
+                              </div>
+                              <div>
+                                   <dt>Especialidad</dt>
+                                   <dd>Velocidad y forense</dd>
+                              </div>
+                         </dl>
+                    </div>
+               </article>
+
+               <article class="char-card char-hero" data-id="hero-aquaman">
+                    <div class="char-media">
+                         <img src="../img/aquaman.webp" alt="Aquaman">
+                    </div>
+                    <div class="char-body">
+                         <div class="char-top">
+                              <span class="char-badge">ATLANTIS</span>
+                              <button type="button" class="fav-btn" aria-pressed="false"
+                                   aria-label="Añadir Aquaman a favoritos">
+                                   ♡ Favorito
+                              </button>
+                         </div>
+                         <h2>Aquaman</h2>
+                         <p class="char-desc">
+                              Soberano de Atlantis y puente entre el océano y la superficie, con resistencia subacuática
+                              y dominio sobre la fauna marina.
+                         </p>
+                         <dl class="char-meta">
+                              <div>
+                                   <dt>Identidad</dt>
+                                   <dd>Arthur Curry</dd>
+                              </div>
+                              <div>
+                                   <dt>Rol</dt>
+                                   <dd>Rey de Atlantis</dd>
+                              </div>
+                         </dl>
+                    </div>
+               </article>
+
+               <article class="char-card char-hero" data-id="hero-green-lantern">
+                    <div class="char-media">
+                         <img src="../img/GreenLantern.70929296.avif" alt="Linterna Verde">
+                    </div>
+                    <div class="char-body">
+                         <div class="char-top">
+                              <span class="char-badge">SECTOR 2814</span>
+                              <button type="button" class="fav-btn" aria-pressed="false"
+                                   aria-label="Añadir Linterna Verde a favoritos">
+                                   ♡ Favorito
+                              </button>
+                         </div>
+                         <h2>Linterna Verde</h2>
+                         <p class="char-desc">
+                              Miembro de los Green Lantern Corps cuyo anillo proyecta estructuras sólidas de energía
+                              limitadas solo por su voluntad.
+                         </p>
+                         <dl class="char-meta">
+                              <div>
+                                   <dt>Identidad</dt>
+                                   <dd>Hal Jordan</dd>
+                              </div>
+                              <div>
+                                   <dt>Arma</dt>
+                                   <dd>Anillo de poder</dd>
+                              </div>
+                         </dl>
+                    </div>
+               </article>
+          </section>
+     </main>
+
+     <footer class="site-footer">
+          <div class="footer-inner">
+               <div class="footer-brand">
+                    <img src="../img/DC_Comics_2024.svg.webp" alt="Logo de DC">
+               </div>
+               <p class="footer-note">Contenido no oficial con fines educativos · 2026</p>
+          </div>
+     </footer>
+
+     <script src="../js/favoritos.js" defer></script>
+</body>
+
+</html>
